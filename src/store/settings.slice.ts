@@ -2,7 +2,7 @@ import { createSlice } from '@reduxjs/toolkit'
 import { SettingsState } from '../interfaces'
 
 const initialState: SettingsState = {
-  theme: 'dark',
+  theme: 'light',
   language: 'en'
 }
 

@@ -25,42 +25,31 @@ const SettingsPage = () => {
     <div className="sp-wrapper">
       <h1>Settings</h1>
 
-      <div className="sp-panel">
-        <div className="sp-setting sp-setting-gap">
-          <div className="sp-label">Theme</div>
-          <div className="sp-options">
-            <Button
-              variant="secondary"
-              state={settings.theme === 'light' ? 'disabled' : 'default'}
-              onClick={() => setTheme('light')}>
-              Light
-            </Button>
-            <Button
-              variant="secondary"
-              state={settings.theme === 'dark' ? 'disabled' : 'default'}
-              onClick={() => setTheme('dark')}>
-              Dark
-            </Button>
-          </div>
-          <div className="sp-selection">
-            Current: <code>{settings.theme}</code>
-          </div>
+      <div className="sp-setting sp-setting-gap">
+        <div className="sp-label">Theme</div>
+        <div className="sp-options">
+          <Button
+            state={settings.theme === 'light' ? 'disabled' : 'default'}
+            onClick={() => setTheme('light')}>
+            Light
+          </Button>
+          <Button
+            state={settings.theme === 'dark' ? 'disabled' : 'default'}
+            onClick={() => setTheme('dark')}>
+            Dark
+          </Button>
         </div>
+      </div>
 
-        <div className="sp-setting">
-          <div className="sp-label">Language</div>
-          <select
-            className="sp-dropdown"
-            value={settings.language}
-            onChange={(e) => setLanguage(e.target.value)}>
-            <option value="en">English</option>
-            <option value="de">German</option>
-          </select>
-
-          <div className="sp-selection">
-            Current: <code>{settings.language}</code>
-          </div>
-        </div>
+      <div className="sp-setting">
+        <div className="sp-label">Language</div>
+        <select
+          className="sp-dropdown"
+          value={settings.language}
+          onChange={(e) => setLanguage(e.target.value)}>
+          <option value="en">English</option>
+          <option value="de">German</option>
+        </select>
       </div>
     </div>
   )
