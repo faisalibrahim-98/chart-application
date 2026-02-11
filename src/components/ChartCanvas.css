@@ -1,9 +1,5 @@
-.cc-wrapper {
-  overflow-x: 'auto';
-}
-
 .cc-canvas {
-  display: 'block';
+  display: block;
   border-radius: var(--b-radius);
   border: 1px solid black;
 }

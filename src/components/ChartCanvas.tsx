@@ -41,7 +41,6 @@ const ChartCanvas = ({ lines }: CanvasProps) => {
     canvas.width = WIDTH
     canvas.height = HEIGHT
 
-    // Colors
     const bg = theme === 'dark' ? '#0f172a' : '#ffffff'
     const axis = theme === 'dark' ? '#94a3b8' : '#6b7280'
     const text = theme === 'dark' ? '#e5e7eb' : '#111827'
@@ -51,21 +50,21 @@ const ChartCanvas = ({ lines }: CanvasProps) => {
     const plotW = WIDTH - padding.left - padding.right
     const plotH = HEIGHT - padding.top - padding.bottom
 
-    // Bounds (min/max only)
+    // Bounds
     const { minX, maxX, minY, maxY } = getBounds(lines)
     const rangeX = maxX - minX || 1
     const rangeY = maxY - minY || 1
 
-    // Minimal mapping functions
+    // mapping functions
     const toX = (x: number) => padding.left + ((x - minX) / rangeX) * plotW
     const toY = (y: number) => padding.top + (1 - (y - minY) / rangeY) * plotH
 
-    // Clear + background
+    // clear background then fill it
     ctx.clearRect(0, 0, WIDTH, HEIGHT)
     ctx.fillStyle = bg
     ctx.fillRect(0, 0, WIDTH, HEIGHT)
 
-    // Axes
+    // Axis
     ctx.strokeStyle = axis
     ctx.lineWidth = 1.5
     ctx.beginPath()
@@ -117,7 +116,7 @@ const ChartCanvas = ({ lines }: CanvasProps) => {
   }, [lines, theme])
 
   return (
-    <div className="cc-wrapper" style={{ width: WIDTH }}>
+    <div style={{ width: WIDTH }}>
       <canvas ref={canvasRef} className="cc-canvas" />
     </div>
   )

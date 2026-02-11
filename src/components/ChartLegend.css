@@ -13,5 +13,5 @@
 .cl-box {
   width: 12px;
   height: 12px;
-  border-radius: var(--b-radius);
+  border-radius: 2px;
 }
