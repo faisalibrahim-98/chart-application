@@ -1,0 +1,26 @@
+.container {
+  color: var(--text);
+}
+
+.header {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  border-bottom: 1px solid var(--text);
+  background-color: var(--header-bg);
+}
+
+.link-default {
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: var(--b-radius);
+  font-weight: 600;
+  color: var(--text);
+  background: var(--bg);
+  margin: 0px 10px 0px 10px;
+}
+
+.main-content {
+  display: flex;
+  justify-content: center;
+}

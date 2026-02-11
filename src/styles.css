@@ -1,0 +1,25 @@
+html[data-theme='dark'] {
+  --bg: #323232;
+  --header-bg: #464858;
+  --card-bg: #212438;
+  --primary: #0d0d3b;
+  --text: #ffffff;
+}
+
+html[data-theme='light'] {
+  --bg: #ffffff;
+  --header-bg: #ffffff;
+  --card-bg: #e6e6e6;
+  --primary: #0f52ba;
+  --text: #000000;
+}
+
+:root {
+  --b-radius: 6px;
+}
+
+body {
+  margin: 0px;
+  background-color: var(--bg);
+  font-family: 'Roboto', sans-serif;
+}
